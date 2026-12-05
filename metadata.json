@@ -1,0 +1,6 @@
+{
+  "name": "Bakso Ikan Ali — Informasi Lokasi & QR Titik Kunci",
+  "description": "Aplikasi web geospasial informasi lokasi outlet, area jangkauan pengiriman, pemesanan via scan QR titik antar, dan manajemen riwayat pembelian Bakso Ikan Ali Pangkalpinang.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
